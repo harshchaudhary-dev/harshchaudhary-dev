@@ -1,86 +1,85 @@
-<h1 align="center">Hi 👋, I'm Harsh Chaudhary</h1>
 
-<h3 align="center">
-Aspiring Software Developer | Python Learner | Future DSA & Full-Stack Developer
-</h3>
+<div align="center">
+
+# Hey, I'm Harsh Chaudhary 👋
+
+### Software Developer | AI Enthusiast | Tech Explorer
+
+Building ideas into projects, exploring AI, and developing software that makes a difference.
+
+<br/>
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/harshchaudhary-dev)
+[![Profile Views](https://komarev.com/ghpvc/?username=harshchaudhary-dev&style=for-the-badge&color=blueviolet)](https://github.com/harshchaudhary-dev)
+
+</div>
 
 ---
 
 ## 🚀 About Me
 
-I am currently building my programming foundation step by step.  
-My goal is to become a skilled software developer with strong knowledge of Python, DSA, Web Development, and future AI-based projects.
-
-- 🌱 Currently learning: Python & GitHub
-- 🧠 Next goal: DSA with C++
-- 💻 Future focus: Full-Stack Development
-- 🎯 Short-term goal: Internship at top tech companies
-- 📱 Building projects from mobile while improving daily
+- 💻 Interested in **Software Development & Emerging Technologies**
+- 🤖 Exploring **Artificial Intelligence and AI-powered solutions**
+- 🌐 Working on projects around **Decentralized AI Networks**
+- 🐍 Practicing Python and strengthening programming fundamentals
+- 🛠️ Building practical projects and experimenting with new ideas
+- 🎯 My goal is to create impactful software and intelligent applications.
 
 ---
 
-## 🛠️ Tech Stack
+## 🧠 Areas of Interest
 
-### Languages
-![Python](https://img.shields.io/badge/Python-Beginner-blue?style=for-the-badge&logo=python)
-![HTML](https://img.shields.io/badge/HTML-Learned-orange?style=for-the-badge&logo=html5)
-![CSS](https://img.shields.io/badge/CSS-Next-blue?style=for-the-badge&logo=css3)
-
-### Tools
-![GitHub](https://img.shields.io/badge/GitHub-Learning-black?style=for-the-badge&logo=github)
-![Pydroid](https://img.shields.io/badge/Pydroid-Mobile%20Coding-green?style=for-the-badge)
+<p align="center">
+  <img src="https://img.shields.io/badge/Artificial_Intelligence-8A2BE2?style=for-the-badge&logo=probot&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Software_Development-0078D4?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Decentralized_Technology-222222?style=for-the-badge&logo=ethereum&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+</p>
 
 ---
 
-## 📌 Current Learning Journey
+## 📂 Featured Projects
 
-### ✅ Completed
-- HTML
-- GitHub Profile Setup
-- Python Beginner Programs
-
-### 🔥 Currently Working On
-- Python Practice Programs
-- Logic Building
-- Beginner Projects
-
-### 🎯 Upcoming Goals
-- CSS
-- JavaScript
-- DSA with C++
-- Full-Stack Projects
-- AI Projects
+| Project | Description |
+|---|---|
+| 🤖 Decentralized AI Network | Exploring decentralized AI concepts and network-based solutions. |
+| ✅ To-Do List | A practical productivity application project. |
+| 🐍 Python Practice Projects | Programming practice and Python fundamentals. |
 
 ---
 
-## 📂 Featured Repository
+## 🔮 What's Coming Next?
 
-### 🐍 Python Practice
-A collection of my Python beginner programs and practice problems.
+I'm continuously working towards building more advanced projects.
 
-Programs included:
-- Multiplication Table Program
-- Calculator
-- Even/Odd Checker
-- Number Guessing Game
-- Marks Grade System
+- 🤖 AI-powered applications
+- 🧠 Machine Learning experiments
+- ⚡ Intelligent automation tools
+- 💻 Software development projects
+- 🌐 Innovative decentralized solutions
 
----
-
-## 📊 GitHub Stats
-
-![Harsh's GitHub Stats](https://github-readme-stats.vercel.app/api?username=harshchaudhary-dev&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=harshchaudhary-dev&layout=compact&theme=tokyonight)
+**More experiments. More learning. More building.**
 
 ---
 
-## 🤝 Connect With Me
+## 📊 GitHub Statistics
 
-- 📧 Email: harshchaudhary.codes@gmail.com
-- 💼 LinkedIn: https://www.linkedin.com/in/harsh-chaudhary-609ba441b
-- 🌐 Portfolio: coming soon
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=harshchaudhary-dev&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshchaudhary-dev&layout=compact&theme=tokyonight&hide_border=true" />
+
+</div>
 
 ---
 
-<h3 align="center">Building myself one commit at a time 🚀</h3>
+<div align="center">
+
+### 💡 Learn • Build • Innovate
+
+*Turning curiosity into code, and ideas into reality.*
+
+**Thanks for visiting my profile! ⭐**
+
+</div>
