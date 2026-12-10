@@ -109,26 +109,6 @@ I believe great software isn't just about writing code — it's about making sur
 
 ---
 
-## ◈ PROJECTS / DIGITAL LAB
-
-<div align="center">
-
-<a href="https://github.com/harshchaudhary-dev/Decentralized-AI-network">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=harshchaudhary-dev&repo=Decentralized-AI-network&theme=tokyonight&hide_border=true"/>
-</a>
-
-<a href="https://github.com/harshchaudhary-dev/To-Do-list">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=harshchaudhary-dev&repo=To-Do-list&theme=tokyonight&hide_border=true"/>
-</a>
-
-<a href="https://github.com/harshchaudhary-dev/python-practice-projects">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=harshchaudhary-dev&repo=python-practice-projects&theme=tokyonight&hide_border=true"/>
-</a>
-
-</div>
-
----
-
 ## ◈ THE QA MINDSET
 
 <div align="center">
