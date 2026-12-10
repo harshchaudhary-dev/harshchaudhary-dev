@@ -139,21 +139,6 @@ I believe great software isn't just about writing code — it's about making sur
 
 ---
 
-## ◈ GITHUB ANALYTICS
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=harshchaudhary-dev&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshchaudhary-dev&layout=compact&theme=tokyonight&hide_border=true"/>
-
-<br/><br/>
-
-<img width="85%" src="https://github-readme-streak-stats.herokuapp.com/?user=harshchaudhary-dev&theme=tokyonight&hide_border=true"/>
-
-</div>
-
----
 
 ## ◈ CAREER OBJECTIVE
 
